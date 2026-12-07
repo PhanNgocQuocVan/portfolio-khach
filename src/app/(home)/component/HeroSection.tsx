@@ -59,7 +59,7 @@ export default function HeroSection() {
         <div className="flex items-center justify-between w-full">
           <div>
             <p className="text-[#1a1a1a] text-lg font-semibold tracking-tight">
-              Thi Tu Anh (Annie) Doan
+              Thi Tu Anh (Stella) Doan
             </p>
             <p className="text-[#1a1a1a] text-sm font-normal tracking-wide">
               Retail & Scenography Designer
@@ -74,7 +74,7 @@ export default function HeroSection() {
               LinkedIn
             </a>
             <a
-              href="https://wa.me/+33622089782"
+              href="https://wa.me/84906431476"
               target="_blank"
               className="text-[#1a1a1a] hover:underline text-sm font-medium"
             >
@@ -173,7 +173,7 @@ export default function HeroSection() {
         <div className="flex items-start justify-between px-5 pt-11 pb-2 shrink-0">
           <div>
             <p className="text-[#1a1a1a] text-[15px] font-semibold tracking-tight leading-none">
-              Thi Tu Anh (Annie) Doan
+              Thi Tu Anh (Stella) Doan
             </p>
             <p className="text-[#1a1a1a] text-[10px] tracking-[0.14em] uppercase mt-[5px] leading-none">
               Retail & Scenography Designer
@@ -190,7 +190,7 @@ export default function HeroSection() {
             </a>
             <span className="text-[#ccc] text-[10px]">·</span>
             <a
-              href="https://wa.me/+33622089782"
+              href="https://wa.me/84906431476"
               target="_blank"
               className="text-[#1a1a1a] text-[11px] font-medium"
             >

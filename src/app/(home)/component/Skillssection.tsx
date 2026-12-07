@@ -59,10 +59,10 @@ const languages: SkillItem[] = [
     hideTick: true,
   },
   {
-    label: "Italian",
+    label: "Chinese",
     value: 40,
     level: "A2",
-    code: "IT",
+    code: "ZH",
     hideValue: true,
     hideTick: true,
   },

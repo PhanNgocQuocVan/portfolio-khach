@@ -9,7 +9,7 @@ export default function Footer() {
     {
       id: 1,
       name: "Zalo",
-      url: "https://zalo.me/+33622089782",
+      url: "https://zalo.me/0906431476",
       image: "/images/zalo.png",
       color: "#0068FF",
     },
@@ -23,7 +23,7 @@ export default function Footer() {
     {
       id: 3,
       name: "Whatsapp",
-      url: "https://wa.me/+33622089782",
+      url: "https://wa.me/84906431476",
       image: "/images/whatsapp.png",
       color: "#25D366",
     },
